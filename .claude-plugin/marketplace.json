@@ -1,0 +1,11 @@
+{
+  "name": "hamdan-skills",
+  "owner": { "name": "Hamdan Bashar" },
+  "plugins": [
+    {
+      "name": "hamdan-skills",
+      "source": "./",
+      "description": "learn-repo: explain any repo with diagrams, then interview you"
+    }
+  ]
+}
